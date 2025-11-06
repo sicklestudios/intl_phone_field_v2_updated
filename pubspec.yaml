@@ -1,0 +1,26 @@
+name: intl_phone_field_v2_updated
+description: A customised Flutter TextFormField to input international phone number along with country code, flag, dial code, validation and currency information.
+version: 4.0.2
+homepage: https://github.com/sicklestudios/intl_phone_field_v2_updated
+repository: https://github.com/sicklestudios/intl_phone_field_v2_updated
+
+
+# License: MIT License
+# Copyright (c) 2025 Muhammad Haris Amer
+
+environment:
+  sdk: ">=3.7.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+  test: ^1.25.15
+
+flutter:
+  assets:
+    - assets/flags/
